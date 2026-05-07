@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Gumbuya World — One Day. Three Completely Different Worlds.</title>
+  <meta name="description" content="Victoria's only place where your family can ride, splash and connect with wildlife — all in one day. Three worlds, one ticket, just 50 minutes from Melbourne.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@400;500;600;700&family=Lato:wght@300;400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css?v=6">
+</head>
+<body>
+
+  <!-- ANNOUNCEMENT BAR -->
+  <div class="announce">
+    <span>One day. Three completely different worlds. <a href="#tickets">Book from $54 →</a></span>
+  </div>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__logo" aria-label="Gumbuya World home">
+        <img src="./img/gumbuya-logo.png" alt="Gumbuya World" width="120">
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__menu" id="navMenu">
+        <li><a href="#worlds">The Three Worlds</a></li>
+        <li><a href="#wildlife">Wildlife</a></li>
+        <li><a href="#water">Water Park</a></li>
+        <li><a href="#thrill">Thrill Rides</a></li>
+        <li><a href="#tickets">Tickets</a></li>
+        <li><a href="#tickets" class="nav__cta">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <header class="hero" id="top">
+    <div class="hero__bg">
+      <img src="./img/park-aerial.png" alt="Aerial view of Gumbuya World set in Victorian bushland">
+    </div>
+    <div class="hero__overlay"></div>
+    <div class="hero__content">
+      <p class="hero__kicker">Victoria's only full-day family experience</p>
+      <h1 class="hero__title">
+        <span class="hero__line hero__line--white">One day.</span>
+        <span class="hero__line hero__line--orange">Three completely</span>
+        <span class="hero__line hero__line--white">different worlds.</span>
+      </h1>
+      <p class="hero__sub">
+        Ride. Splash. Connect with wildlife. All on one ticket, just 50 minutes from Melbourne.
+      </p>
+      <div class="hero__ctas">
+        <a href="#tickets" class="btn btn--orange">Book Your Day</a>
+        <a href="#worlds" class="btn btn--ghost">Explore the Three Worlds ↓</a>
+      </div>
+      <div class="hero__zones">
+        <span class="hero__zone hero__zone--thrill">Thrill Rides</span>
+        <span class="hero__zone hero__zone--water">Water Park</span>
+        <span class="hero__zone hero__zone--wildlife">Wildlife</span>
+      </div>
+    </div>
+    <div class="hero__scroll-hint" aria-hidden="true">
+      <span>Scroll</span>
+      <span class="hero__scroll-line"></span>
+    </div>
+  </header>
+
+  <!-- TRUST STRIP -->
+  <section class="trust">
+    <div class="container">
+      <div class="trust__row">
+        <div class="trust__item">
+          <span class="trust__num" data-target="3">0</span>
+          <span class="trust__label">Worlds<br>One Ticket</span>
+        </div>
+        <div class="trust__divider"></div>
+        <div class="trust__item">
+          <span class="trust__num" data-target="35" data-suffix="+">0</span>
+          <span class="trust__label">Rides &<br>Attractions</span>
+        </div>
+        <div class="trust__divider"></div>
+        <div class="trust__item">
+          <span class="trust__num" data-target="50" data-suffix="+">0</span>
+          <span class="trust__label">Native<br>Animals</span>
+        </div>
+        <div class="trust__divider"></div>
+        <div class="trust__item">
+          <span class="trust__num" data-target="50">0</span>
+          <span class="trust__label">Minutes<br>from Melbourne</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THREE WORLDS — HERO SECTION -->
+  <section class="worlds" id="worlds">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">The Three Worlds</p>
+        <h2 class="section-title">
+          One ticket.<br>
+          <span class="orange">Three completely</span><br>
+          different worlds.
+        </h2>
+        <p class="section-lead">
+          No other venue in Victoria delivers thrill rides, a full water park and native wildlife in a single day. Three worlds, one place — that's something for everyone.
+        </p>
+      </div>
+
+      <div class="worlds__grid">
+        <article class="world world--thrill">
+          <div class="world__badge">
+            <img src="./img/zone-thrill-logo.png" alt="Thrill Rides — Gumbuya World zone badge">
+          </div>
+          <h3 class="world__title">Thrill Rides</h3>
+          <p class="world__tag">Pulse-quickening adventure</p>
+          <p class="world__copy">
+            From family-favourite carousels to drop-tower screams. Coasters, spinners, and rides scaled for every level — toddlers to teens to first-timers brave enough to try.
+          </p>
+          <ul class="world__list">
+            <li>Mining Racer Coaster</li>
+            <li>Project Zero</li>
+            <li>Berry Twirl</li>
+          </ul>
+        </article>
+
+        <article class="world world--water">
+          <div class="world__badge">
+            <img src="./img/zone-water-logo.png" alt="Water Park — Gumbuya World zone badge">
+          </div>
+          <h3 class="world__title">Water Park</h3>
+          <p class="world__tag">Splash-soaked summer days</p>
+          <p class="world__copy">
+            Tropical-feeling slides, a wave pool and shaded splash zones. The kind of summer day that ends with kids in towels and parents finally catching a break.
+          </p>
+          <ul class="world__list">
+            <li>Wave Pool</li>
+            <li>Eight water slides</li>
+            <li>Surfs Up</li>
+          </ul>
+        </article>
+
+        <article class="world world--wildlife">
+          <div class="world__badge">
+            <img src="./img/zone-wildlife-logo.png" alt="Wildlife — Gumbuya World zone badge">
+          </div>
+          <h3 class="world__title">Wildlife</h3>
+          <p class="world__tag">Up close with native Australia</p>
+          <p class="world__copy">
+            Walk-through kangaroo enclosures, koala encounters and reptile experiences. A genuine native-animal park inside a theme park — included on every ticket.
+          </p>
+          <ul class="world__list">
+            <li>Kangaroo Walk-Through</li>
+            <li>Koala Encounters</li>
+            <li>Reptile House</li>
+          </ul>
+        </article>
+      </div>
+
+      <p class="worlds__footnote">
+        <strong>The triple offer is irreplaceable.</strong> Rides + water park + wildlife in one ticket. No Victorian competitor delivers all three.
+      </p>
+    </div>
+  </section>
+
+  <!-- WILDLIFE FEATURE -->
+  <section class="feature feature--wildlife" id="wildlife">
+    <div class="container feature__inner">
+      <div class="feature__media">
+        <img src="./img/wildlife-encounter.png" alt="Child meeting a kangaroo at Gumbuya World">
+        <span class="feature__sticker">Wildlife</span>
+      </div>
+      <div class="feature__copy">
+        <p class="eyebrow eyebrow--green">Wildlife</p>
+        <h2 class="feature__title">
+          Real Aussie<br>
+          <span class="green">animals.</span><br>
+          Real close.
+        </h2>
+        <p class="feature__lead">
+          Walk among kangaroos. Meet a koala. Watch a python yawn. Gumbuya's Wildlife World is a working native sanctuary — not an exhibit. Included free with every ticket.
+        </p>
+        <ul class="feature__list">
+          <li>Kangaroo Walk-Through</li>
+          <li>Koala Encounters</li>
+          <li>Reptile House</li>
+          <li>Nocturnal Animals</li>
+        </ul>
+        <a href="#tickets" class="btn btn--green-outline">See What's On</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WATER FEATURE -->
+  <section class="feature feature--water" id="water">
+    <div class="container feature__inner feature__inner--reverse">
+      <div class="feature__media">
+        <img src="./img/water-family.png" alt="Family enjoying the water park at Gumbuya World">
+        <span class="feature__sticker feature__sticker--aqua">Water Park</span>
+      </div>
+      <div class="feature__copy">
+        <p class="eyebrow eyebrow--aqua">Water Park</p>
+        <h2 class="feature__title">
+          Slides, splashes,<br>
+          <span class="aqua">and a wave</span><br>
+          for everyone.
+        </h2>
+        <p class="feature__lead">
+          A full water park inside the day. Body slides for the brave, the wave pool for the crew, and a toddler bay for the smallest splashers. Lifeguards everywhere. Sunshade where it matters.
+        </p>
+        <ul class="feature__list">
+          <li>Boomerango (intermediate)</li>
+          <li>Wave Pool (all ages)</li>
+          <li>Toddler Splash Bay</li>
+          <li>Cabanas + shaded loungers</li>
+        </ul>
+        <a href="#tickets" class="btn btn--aqua-outline">Plan Your Splash Day</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- THRILL FEATURE -->
+  <section class="feature feature--thrill" id="thrill">
+    <div class="container feature__inner">
+      <div class="feature__media">
+        <img src="./img/hero-coaster.png" alt="Roller coaster at Gumbuya World">
+        <span class="feature__sticker feature__sticker--orange">Thrill Rides</span>
+      </div>
+      <div class="feature__copy">
+        <p class="eyebrow eyebrow--orange">Thrill Rides</p>
+        <h2 class="feature__title">
+          Rides scaled<br>
+          <span class="orange">to every</span><br>
+          level of brave.
+        </h2>
+        <p class="feature__lead">
+          No need to drive interstate for a coaster. From toddler-safe carousels to drop-tower screams, Gumbuya's thrill line-up is designed for mixed-age families — so the brave ones get their hits and the little ones still leave smiling.
+        </p>
+        <ul class="feature__list">
+          <li>Project Zero (extreme drop)</li>
+          <li>Mining Racer Coaster (family coaster)</li>
+          <li>Rebel & Rush Hour (thrill)</li>
+          <li>Berry Twirl & Ray's Express (all ages)</li>
+        </ul>
+        <a href="#tickets" class="btn btn--orange-outline">See the Ride Line-Up</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT'S ON THE TICKET -->
+  <section class="pillars" id="promise">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <p class="eyebrow eyebrow--white">One ticket. All three worlds.</p>
+        <h2 class="section-title section-title--white">
+          What's on<br>
+          <span class="orange">your day pass.</span>
+        </h2>
+        <p class="section-lead section-lead--white">
+          No tiers. No upsell. The same ticket unlocks every ride, slide and wildlife encounter — from open to close.
+        </p>
+      </div>
+
+      <div class="pillars__grid">
+        <div class="pillar">
+          <span class="pillar__num">01</span>
+          <h3 class="pillar__title">All three worlds</h3>
+          <p class="pillar__copy">
+            Thrill Rides, Water Park and Wildlife are all included. Move between them as the day unfolds.
+          </p>
+        </div>
+        <div class="pillar">
+          <span class="pillar__num">02</span>
+          <h3 class="pillar__title">All day, all-ages</h3>
+          <p class="pillar__copy">
+            From toddlers to grandparents — every age has rides, splash zones and animal encounters built for them.
+          </p>
+        </div>
+        <div class="pillar">
+          <span class="pillar__num">03</span>
+          <h3 class="pillar__title">No surprises</h3>
+          <p class="pillar__copy">
+            Up-front pricing. Live queue times. Allergen-friendly food. We tell you what to expect — and we deliver it.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ALL-IN-ONE BANNER -->
+  <section class="banner">
+    <div class="banner__triptych">
+      <div class="banner__panel" style="background-image:url('./img/hero-coaster.png')"><span class="banner__label">Thrill</span></div>
+      <div class="banner__panel" style="background-image:url('./img/water-family.png')"><span class="banner__label">Water</span></div>
+      <div class="banner__panel" style="background-image:url('./img/wildlife-kangaroo.png')"><span class="banner__label">Wildlife</span></div>
+    </div>
+    <div class="banner__copy">
+      <h2 class="banner__title">
+        Three worlds.<br>
+        One ticket.<br>
+        <span class="orange">One unforgettable day.</span>
+      </h2>
+      <a href="#tickets" class="btn btn--orange btn--lg">Book Your Day</a>
+    </div>
+  </section>
+
+  <!-- TICKETS -->
+  <section class="tickets" id="tickets">
+    <div class="container">
+      <div class="section-head section-head--center">
+        <p class="eyebrow">Tickets</p>
+        <h2 class="section-title">
+          One ticket.<br>
+          <span class="aqua">Three worlds.</span>
+        </h2>
+        <p class="section-lead">
+          Every ticket includes thrill rides, the full water park and wildlife. No upgrades. No tiered access.
+        </p>
+      </div>
+
+      <div class="tickets__grid">
+        <article class="ticket">
+          <p class="ticket__tag">Most Popular</p>
+          <h3 class="ticket__title">Day Pass</h3>
+          <p class="ticket__price"><span>$</span>54</p>
+          <p class="ticket__sub">per person · all three worlds</p>
+
+          <div class="ticket__includes">
+            <p class="ticket__includes-label">Includes entry to</p>
+            <div class="ticket__zones">
+              <img src="img/zone-thrill-logo.png" alt="Thrill Rides" class="ticket__zone">
+              <img src="img/zone-water-logo.png" alt="Water Park" class="ticket__zone">
+              <img src="img/zone-wildlife-logo.png" alt="Wildlife World" class="ticket__zone">
+            </div>
+          </div>
+
+          <ul class="ticket__list">
+            <li>Unlimited thrill rides</li>
+            <li>Full water park access</li>
+            <li>Wildlife encounters</li>
+            <li>Free parking</li>
+          </ul>
+          <a href="#" class="btn btn--orange ticket__cta">Book Day Pass</a>
+        </article>
+
+        <article class="ticket ticket--feature">
+          <p class="ticket__tag ticket__tag--gold">Best Value</p>
+          <h3 class="ticket__title">Annual Pass</h3>
+          <p class="ticket__price"><span>$</span>129</p>
+          <p class="ticket__sub">unlimited visits · one full year</p>
+
+          <div class="ticket__includes">
+            <p class="ticket__includes-label">Unlimited entry to</p>
+            <div class="ticket__zones">
+              <img src="img/zone-thrill-logo.png" alt="Thrill Rides" class="ticket__zone">
+              <img src="img/zone-water-logo.png" alt="Water Park" class="ticket__zone">
+              <img src="img/zone-wildlife-logo.png" alt="Wildlife World" class="ticket__zone">
+            </div>
+          </div>
+
+          <ul class="ticket__list">
+            <li>Pays for itself in 3 visits</li>
+            <li>10% off food &amp; merch</li>
+            <li>Member-only events</li>
+            <li>Bring-a-friend day</li>
+          </ul>
+          <a href="#" class="btn btn--orange ticket__cta">Get Annual Pass</a>
+        </article>
+
+        <article class="ticket">
+          <p class="ticket__tag">Best for Groups</p>
+          <h3 class="ticket__title">Family Pack</h3>
+          <p class="ticket__price"><span>$</span>189</p>
+          <p class="ticket__sub">2 adults + 2 kids · save $27</p>
+
+          <div class="ticket__includes">
+            <p class="ticket__includes-label">Includes entry to</p>
+            <div class="ticket__zones">
+              <img src="img/zone-thrill-logo.png" alt="Thrill Rides" class="ticket__zone">
+              <img src="img/zone-water-logo.png" alt="Water Park" class="ticket__zone">
+              <img src="img/zone-wildlife-logo.png" alt="Wildlife World" class="ticket__zone">
+            </div>
+          </div>
+
+          <ul class="ticket__list">
+            <li>Full park access for 4</li>
+            <li>One free family photo</li>
+            <li>Free parking</li>
+            <li>Picnic-friendly</li>
+          </ul>
+          <a href="#" class="btn btn--orange ticket__cta">Buy Family Pack</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Quick Answers</p>
+        <h2 class="section-title">Plan your<br><span class="orange">three-world day.</span></h2>
+      </div>
+      <div class="faq__list">
+        <details class="faq__item">
+          <summary>What's included on one ticket?</summary>
+          <p>All three worlds: thrill rides, the full water park and wildlife encounters. No upgrades or tiered access — every guest gets the full park.</p>
+        </details>
+        <details class="faq__item">
+          <summary>How long should we plan to stay?</summary>
+          <p>A full day. Most families spend 6–8 hours and still don't see everything. We're 50 minutes from Melbourne, so plan a 9am arrival to make the most of it.</p>
+        </details>
+        <details class="faq__item">
+          <summary>Is there enough for younger children?</summary>
+          <p>Absolutely. Toddler-safe rides, a Splash Bay for under-5s, walk-through wildlife and shaded picnic areas. Built for mixed-age families.</p>
+        </details>
+        <details class="faq__item">
+          <summary>What about food, dietary needs and bringing your own?</summary>
+          <p>Multiple food outlets across the park with vegetarian, vegan and gluten-free options. You're welcome to bring a picnic — shaded BYO zones are available.</p>
+        </details>
+        <details class="faq__item">
+          <summary>What if it rains?</summary>
+          <p>Wildlife encounters, undercover rides and indoor experiences run rain or shine. Severe weather refunds and reschedules are available — see ticketing for details.</p>
+        </details>
+        <details class="faq__item">
+          <summary>How do I avoid queues on busy days?</summary>
+          <p>Visit midweek if you can, arrive at opening, and use our Smart Day Planner. Annual Pass holders get priority entry on peak days.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta">
+    <div class="container">
+      <h2 class="final-cta__title">
+        Three worlds. One day.<br>
+        <span class="orange">Your best day out.</span>
+      </h2>
+      <p class="final-cta__sub">
+        Just 50 minutes from Melbourne. Ride. Splash. Connect with wildlife. All on one ticket.
+      </p>
+      <a href="#tickets" class="btn btn--orange btn--lg">Book Tickets Now</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="./img/gumbuya-logo.png" alt="Gumbuya World" width="140">
+          <p>Victoria's only full-day family experience.<br>Three worlds. One ticket. 50 minutes from Melbourne.</p>
+        </div>
+        <div class="footer__cols">
+          <div class="footer__col">
+            <h4>Visit</h4>
+            <ul>
+              <li><a href="#">Park hours</a></li>
+              <li><a href="#">Directions</a></li>
+              <li><a href="#">Park map</a></li>
+              <li><a href="#">Accessibility</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Three Worlds</h4>
+            <ul>
+              <li><a href="#thrill">Thrill Rides</a></li>
+              <li><a href="#water">Water Park</a></li>
+              <li><a href="#wildlife">Wildlife</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Connect</h4>
+            <ul>
+              <li><a href="#">Contact us</a></li>
+              <li><a href="#">Group bookings</a></li>
+              <li><a href="#">Schools &amp; corporates</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__acknowledge">
+        <p>Gumbuya World acknowledges the Bunurong Peoples as the Traditional Custodians of the land on which the park stands and pays respect to Elders past, present and emerging.</p>
+      </div>
+      <div class="footer__legal">
+        <p>© 2026 Gumbuya World &nbsp;·&nbsp; <a href="#">Privacy</a> &nbsp;·&nbsp; <a href="#">Terms</a></p>
+        <p class="footer__credit">A concept by <a href="mailto:digital@motivateadvertising.com.au">Motivate Advertising</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./app.js?v=6"></script>
+</body>
+</html>
